@@ -1,0 +1,18 @@
+# Java  Maven
+target
+.mvn
+.class
+
+# Node.js
+node_modules
+npm-debug.log
+
+# Python
+venv
+__pycache__
+.pyc
+
+# IDE
+.idea
+.vscode
+.iml
