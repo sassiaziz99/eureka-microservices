@@ -1,0 +1,55 @@
+{
+  "info": {
+    "_postman_id": "4fe51826-04f0-4647-bfe2-cdbcca01cf4b",
+    "name": "Atelier API Gateway",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58385436",
+    "_collection_link": "https://go.postman.co/collection/58385436-4fe51826-04f0-4647-bfe2-cdbcca01cf4b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Test Job",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8085/jobs/api/jobs/hello",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8085",
+          "path": [
+            "jobs",
+            "api",
+            "jobs",
+            "hello"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Test Candidat",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8085/candidat/api/candidates/hello",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8085",
+          "path": [
+            "candidat",
+            "api",
+            "candidates",
+            "hello"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
