@@ -16,3 +16,8 @@ __pycache__
 .idea
 .vscode
 .iml
+
+.idea/
+target/
+*.iml
+.mvn/
